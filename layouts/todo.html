@@ -1,0 +1,8 @@
+{{ define "main" }}
+  {{ partial "status-view.html" (dict
+    "code" (.Params.eyebrow | default "TODO · WORK IN PROGRESS")
+    "title" .Title
+    "lead" (.Description | default "This section is scheduled for an upcoming development phase and is not implemented yet.")
+    "icon" "cpu"
+  ) }}
+{{ end }}

@@ -12,7 +12,8 @@
       <ul class="nav__list">
         {{- range site.Menus.main -}}
           {{- $itemURL := .URL | relURL -}}
-          {{- $active := cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL) -}}
+          {{- $isTodo := strings.HasPrefix $itemURL "/todo/" -}}
+          {{- $active := and (not $isTodo) (cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL)) -}}
           <li>
             <a
               href="{{ $itemURL }}"
@@ -47,7 +48,8 @@
       <ul class="mobile-nav__list">
         {{- range site.Menus.main -}}
           {{- $itemURL := .URL | relURL -}}
-          {{- $active := cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL) -}}
+          {{- $isTodo := strings.HasPrefix $itemURL "/todo/" -}}
+          {{- $active := and (not $isTodo) (cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL)) -}}
           <li>
             <a
               href="{{ $itemURL }}"
