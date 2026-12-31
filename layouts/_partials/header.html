@@ -2,7 +2,9 @@
 <header class="site-header">
   <div class="container site-header__inner">
     <a href="{{ "/" | relURL }}" class="brand" aria-label="{{ site.Title }} — Home">
-      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__icon" aria-hidden="true">
+        {{ partial "icon.html" (dict "name" "cpu" "size" 18) }}
+      </span>
       <span class="brand__name">{{ site.Title }}</span>
     </a>
 
@@ -10,7 +12,8 @@
       <ul class="nav__list">
         {{- range site.Menus.main -}}
           {{- $itemURL := .URL | relURL -}}
-          {{- $active := cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL) -}}
+          {{- $isTodo := strings.HasPrefix $itemURL "/todo/" -}}
+          {{- $active := and (not $isTodo) (cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL)) -}}
           <li>
             <a
               href="{{ $itemURL }}"
@@ -45,7 +48,8 @@
       <ul class="mobile-nav__list">
         {{- range site.Menus.main -}}
           {{- $itemURL := .URL | relURL -}}
-          {{- $active := cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL) -}}
+          {{- $isTodo := strings.HasPrefix $itemURL "/todo/" -}}
+          {{- $active := and (not $isTodo) (cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL)) -}}
           <li>
             <a
               href="{{ $itemURL }}"

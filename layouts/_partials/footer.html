@@ -2,6 +2,9 @@
   <div class="container site-footer__inner">
     <div class="site-footer__copy">
       <p class="mono-meta">&copy; {{ now.Year }} {{ site.Params.author }}. Built with Hugo &amp; Markdown.</p>
+      {{- with site.Params.version -}}
+        <span class="version-badge" aria-label="Version {{ . }}">v{{ . }}</span>
+      {{- end -}}
     </div>
 
     <div class="site-footer__links">

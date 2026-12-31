@@ -1,0 +1,26 @@
+{{- $code := .code -}}
+{{- $title := .title -}}
+{{- $lead := .lead -}}
+{{- $icon := .icon | default "terminal" -}}
+<section class="status-page">
+  <div class="container">
+    <div class="status-card">
+      <div class="status-card__badge">
+        <span class="status-card__icon" aria-hidden="true">
+          {{ partial "icon.html" (dict "name" $icon "size" 16) }}
+        </span>
+        <span class="status-card__code">{{ $code }}</span>
+      </div>
+
+      <h1 class="status-card__title">{{ $title }}</h1>
+      <p class="status-card__lead">{{ $lead }}</p>
+
+      <div class="btn-row status-card__actions">
+        <a href="{{ "/" | relURL }}" class="btn btn--primary">
+          {{ partial "icon.html" (dict "name" "arrow-left" "size" 16) }}
+          <span>Return to Home</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
