@@ -212,8 +212,23 @@ a {
   position: relative;
 }
 
+.nav__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1.5px;
+  background-color: transparent;
+  transition: background-color var(--transition);
+}
+
 .nav__link:hover {
   color: var(--text);
+}
+
+.nav__link:hover::after {
+  background-color: var(--accent-muted);
 }
 
 .nav__link--active {
@@ -221,13 +236,8 @@ a {
   font-weight: 500;
 }
 
-.nav__link--active::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -2px;
-  height: 1.5px;
+.nav__link--active::after,
+.nav__link--active:hover::after {
   background-color: var(--accent);
 }
 
