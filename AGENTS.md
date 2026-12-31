@@ -108,6 +108,7 @@ portfolio-hugo/
   - Separate Hugo project in `/workspace/portfolio-hugo` (`v0.174.0`), incremental phase-by-phase workflow with explicit approval before each phase.
   - Hugo `v0.158+` modern config/template APIs (`locale = "en-US"`, `site.Language.Locale`, `layouts/baseof.html`, `layouts/_partials/`).
   - Approved Phase 1 design system (editorial-technical minimalism, Inter + JetBrains Mono, sage-green light/dark palette, Hugo Pipes asset bundling).
+  - Approved public contact email `edsroch4@hotmail.com` in `hugo.toml` and Git author config (`edsonwrocha <edsroch4@hotmail.com>`).
 - **Next recommended action:** Inspect the Phase 1 layout shell at `http://localhost:1313/` and reply to approve **Phase 2 — Home page**.
 
 ## Session Continuity
