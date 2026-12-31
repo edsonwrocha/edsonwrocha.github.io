@@ -187,12 +187,17 @@ a {
   white-space: nowrap;
 }
 
-.brand__mark {
-  width: 0.65rem;
-  height: 0.65rem;
-  border-radius: 2px;
-  background-color: var(--accent);
+.brand__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
   flex-shrink: 0;
+  transition: color var(--transition);
+}
+
+.brand:hover .brand__icon {
+  color: var(--accent-hover);
 }
 
 .nav__list {
