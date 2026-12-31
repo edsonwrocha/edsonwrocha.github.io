@@ -29,10 +29,10 @@
 
 ## Architecture
 
-Current directory structure in `/workspace/portfolio-hugo`:
+Current directory structure in `/workspace/edsonwrocha.github.io`:
 
 ```text
-portfolio-hugo/
+edsonwrocha.github.io/
 ├── .gitignore                    # Ignores /public/, /resources/_gen/, .hugo_build.lock
 ├── AGENTS.md                     # Persistent development guide & progress tracker
 ├── hugo.toml                     # Site config (locale = "en-US", menus, params, Goldmark markup)
@@ -94,7 +94,7 @@ portfolio-hugo/
 ## Current Progress
 
 - **Current phase:** Phase 1 completed — awaiting approval to begin **Phase 2 (Home page)**.
-- **Last completed task:** Initialized Git repository (`main` branch) with `.gitignore` and committed the first version of the project (Phase 0 + Phase 1 shared layout shell); `hugo server` running at `http://localhost:1313/`.
+- **Last completed task:** Renamed project directory to `/workspace/edsonwrocha.github.io` (`baseURL = "https://edsonwrocha.github.io/"`) and verified clean Git working tree ready for remote setup and push.
 - **Current implementation status:**
   - Shared shell (header, navigation, theme toggle, mobile drawer, footer, typography, tokens) is complete and live on `http://localhost:1313/`.
   - `content/_index.md` currently holds a minimal Phase 1 verification stub; no other content sections exist yet.
@@ -105,7 +105,7 @@ portfolio-hugo/
   - Nav links to `/about/`, `/experience/`, `/projects/`, `/skills/`, and `/contact/` will return 404 until their respective phases (Phases 3–7) are approved and implemented.
   - Missing source facts (employer company names, education, certifications, project repo URLs) remain scheduled for explicit Markdown placeholders in Phases 3–5.
 - **Decisions already approved:**
-  - Separate Hugo project in `/workspace/portfolio-hugo` (`v0.174.0`), incremental phase-by-phase workflow with explicit approval before each phase.
+  - Dedicated Hugo project (`v0.174.0`) in `/workspace/edsonwrocha.github.io`, incremental phase-by-phase workflow with explicit approval before each phase.
   - Hugo `v0.158+` modern config/template APIs (`locale = "en-US"`, `site.Language.Locale`, `layouts/baseof.html`, `layouts/_partials/`).
   - Approved Phase 1 design system (editorial-technical minimalism, Inter + JetBrains Mono, sage-green light/dark palette, Hugo Pipes asset bundling).
   - Approved public contact email `edsroch4@hotmail.com` in `hugo.toml` and Git author config (`edsonwrocha <edsroch4@hotmail.com>`).
