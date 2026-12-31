@@ -1,0 +1,9 @@
+# Hugo generated build & cache directories
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db

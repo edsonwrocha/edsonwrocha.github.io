@@ -1,0 +1,19 @@
+{{ define "main" }}
+  <section class="page-intro">
+    <div class="container">
+      <span class="page-intro__eyebrow">{{ site.Params.tagline }}</span>
+      <h1>{{ .Title }}</h1>
+      {{- with .Description -}}
+        <p class="page-intro__lead">{{ . }}</p>
+      {{- end -}}
+    </div>
+  </section>
+
+  {{- if .Content -}}
+    <section class="section">
+      <div class="container prose">
+        {{ .Content }}
+      </div>
+    </section>
+  {{- end -}}
+{{ end }}

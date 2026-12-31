@@ -1,0 +1,14 @@
+<button
+  type="button"
+  class="theme-toggle"
+  data-theme-toggle
+  aria-label="Toggle color theme"
+  title="Toggle light/dark theme"
+>
+  <span class="theme-toggle__icon theme-toggle__icon--sun">
+    {{ partial "icon.html" (dict "name" "sun" "size" 16) }}
+  </span>
+  <span class="theme-toggle__icon theme-toggle__icon--moon">
+    {{ partial "icon.html" (dict "name" "moon" "size" 16) }}
+  </span>
+</button>

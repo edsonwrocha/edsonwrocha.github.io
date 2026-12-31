@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div class="site-footer__copy">
+      <p class="mono-meta">&copy; {{ now.Year }} {{ site.Params.author }}. Built with Hugo &amp; Markdown.</p>
+    </div>
+
+    <div class="site-footer__links">
+      {{- with site.Params.github -}}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="footer-link">
+          {{ partial "icon.html" (dict "name" "github" "size" 15) }}
+          <span>GitHub</span>
+        </a>
+      {{- end -}}
+      {{- with site.Params.linkedin -}}
+        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="footer-link">
+          {{ partial "icon.html" (dict "name" "linkedin" "size" 15) }}
+          <span>LinkedIn</span>
+        </a>
+      {{- end -}}
+      {{- with site.Params.email -}}
+        <a href="mailto:{{ . }}" class="footer-link">
+          {{ partial "icon.html" (dict "name" "mail" "size" 15) }}
+          <span>Email</span>
+        </a>
+      {{- end -}}
+    </div>
+  </div>
+</footer>

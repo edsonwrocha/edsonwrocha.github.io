@@ -1,0 +1,65 @@
+baseURL = "https://edsonwrocha.github.io/"
+locale = "en-US"
+title = "Edson W. Rocha"
+enableRobotsTXT = true
+disableKinds = ["RSS", "taxonomy", "term"]
+
+[taxonomies]
+
+[params]
+  author = "Edson W. Rocha"
+  handle = "edsonwrocha"
+  role = "Software Engineer"
+  tagline = "Embedded Systems · Backend · IoT"
+  description = "Software engineer focused on embedded systems, firmware, IoT communication protocols, and backend development."
+  experienceYears = "4+"
+  availability = "Open to opportunities and technical projects"
+  email = "edisonstack@gmail.com"
+  alternateEmail = "contato@edson.dev"
+  github = "https://github.com/edsonwrocha"
+  githubHandle = "@edsonwrocha"
+  linkedin = "https://linkedin.com/in/edsonwrocha"
+  linkedinHandle = "/in/edsonwrocha"
+
+[[menus.main]]
+  identifier = "home"
+  name = "Home"
+  pageRef = "/"
+  weight = 10
+
+[[menus.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 20
+
+[[menus.main]]
+  identifier = "experience"
+  name = "Experience"
+  url = "/experience/"
+  weight = 30
+
+[[menus.main]]
+  identifier = "projects"
+  name = "Projects"
+  url = "/projects/"
+  weight = 40
+
+[[menus.main]]
+  identifier = "skills"
+  name = "Skills"
+  url = "/skills/"
+  weight = 50
+
+[[menus.main]]
+  identifier = "contact"
+  name = "Contact"
+  url = "/contact/"
+  weight = 60
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false

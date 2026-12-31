@@ -1,0 +1,62 @@
+{{- $currentRel := .RelPermalink -}}
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a href="{{ "/" | relURL }}" class="brand" aria-label="{{ site.Title }} — Home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">{{ site.Title }}</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <ul class="nav__list">
+        {{- range site.Menus.main -}}
+          {{- $itemURL := .URL | relURL -}}
+          {{- $active := cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL) -}}
+          <li>
+            <a
+              href="{{ $itemURL }}"
+              class="nav__link{{ if $active }} nav__link--active{{ end }}"
+              {{ if $active }}aria-current="page"{{ end }}
+            >
+              {{ .Name }}
+            </a>
+          </li>
+        {{- end -}}
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      {{ partial "theme-toggle.html" . }}
+      <button
+        type="button"
+        class="menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        data-menu-toggle
+      >
+        <span class="menu-btn__open">{{ partial "icon.html" (dict "name" "menu" "size" 18) }}</span>
+        <span class="menu-btn__close">{{ partial "icon.html" (dict "name" "close" "size" 18) }}</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    <div class="container">
+      <ul class="mobile-nav__list">
+        {{- range site.Menus.main -}}
+          {{- $itemURL := .URL | relURL -}}
+          {{- $active := cond (eq $itemURL "/") (eq $currentRel "/") (strings.HasPrefix $currentRel $itemURL) -}}
+          <li>
+            <a
+              href="{{ $itemURL }}"
+              class="mobile-nav__link{{ if $active }} mobile-nav__link--active{{ end }}"
+              {{ if $active }}aria-current="page"{{ end }}
+            >
+              {{ .Name }}
+            </a>
+          </li>
+        {{- end -}}
+      </ul>
+    </div>
+  </nav>
+</header>
