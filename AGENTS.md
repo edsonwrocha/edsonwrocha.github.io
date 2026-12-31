@@ -33,6 +33,9 @@ Current directory structure in `/workspace/edsonwrocha.github.io`:
 
 ```text
 edsonwrocha.github.io/
+├── .github/
+│   └── workflows/
+│       └── hugo.yml              # GitHub Actions workflow building & deploying Hugo to GitHub Pages
 ├── .gitignore                    # Ignores /public/, /resources/_gen/, .hugo_build.lock
 ├── AGENTS.md                     # Persistent development guide & progress tracker
 ├── hugo.toml                     # Site config (locale = "en-US", menus, params, Goldmark markup)
@@ -94,7 +97,7 @@ edsonwrocha.github.io/
 ## Current Progress
 
 - **Current phase:** Phase 1 completed — awaiting approval to begin **Phase 2 (Home page)**.
-- **Last completed task:** Renamed project directory to `/workspace/edsonwrocha.github.io` (`baseURL = "https://edsonwrocha.github.io/"`) and verified clean Git working tree ready for remote setup and push.
+- **Last completed task:** Added GitHub Actions deployment workflow (`.github/workflows/hugo.yml`) for GitHub Pages (`v0.174.0` pinned) so every push to `main` builds and publishes the live site to `https://edsonwrocha.github.io/`.
 - **Current implementation status:**
   - Shared shell (header, navigation, theme toggle, mobile drawer, footer, typography, tokens) is complete and live on `http://localhost:1313/`.
   - `content/_index.md` currently holds a minimal Phase 1 verification stub; no other content sections exist yet.
