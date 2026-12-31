@@ -553,6 +553,61 @@ a {
   color: var(--text);
 }
 
+/* Status Pages (404 & TODO Placeholder) */
+.status-page {
+  padding-block: clamp(3.5rem, 10vh, 6rem);
+}
+
+.status-card {
+  max-width: 36rem;
+  padding: var(--space-6);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.status-card__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-border);
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.status-card__icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.status-card__code {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.status-card__title {
+  font-size: var(--text-2xl);
+  letter-spacing: -0.025em;
+}
+
+.status-card__lead {
+  font-size: var(--text-base);
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.status-card__actions {
+  margin-top: var(--space-2);
+}
+
 /* Responsive grids */
 .grid-2 {
   display: grid;

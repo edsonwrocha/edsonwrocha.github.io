@@ -8,7 +8,7 @@ disableKinds = ["RSS", "taxonomy", "term"]
 
 [params]
   # Linux / SemVer versioning: MAJOR.MINOR.PATCH
-  version = "0.0.1"
+  version = "0.0.2"
   author = "Edson W. Rocha"
   handle = "edsonwrocha"
   role = "Software Engineer"
@@ -31,31 +31,31 @@ disableKinds = ["RSS", "taxonomy", "term"]
 [[menus.main]]
   identifier = "about"
   name = "About"
-  url = "/about/"
+  url = "/todo/#about" # Switch to "/about/" in Phase 3
   weight = 20
 
 [[menus.main]]
   identifier = "experience"
   name = "Experience"
-  url = "/experience/"
+  url = "/todo/#experience" # Switch to "/experience/" in Phase 4
   weight = 30
 
 [[menus.main]]
   identifier = "projects"
   name = "Projects"
-  url = "/projects/"
+  url = "/todo/#projects" # Switch to "/projects/" in Phase 5
   weight = 40
 
 [[menus.main]]
   identifier = "skills"
   name = "Skills"
-  url = "/skills/"
+  url = "/todo/#skills" # Switch to "/skills/" in Phase 6
   weight = 50
 
 [[menus.main]]
   identifier = "contact"
   name = "Contact"
-  url = "/contact/"
+  url = "/todo/#contact" # Switch to "/contact/" in Phase 7
   weight = 60
 
 [markup]
