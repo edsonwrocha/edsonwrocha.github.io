@@ -2,7 +2,9 @@
 <header class="site-header">
   <div class="container site-header__inner">
     <a href="{{ "/" | relURL }}" class="brand" aria-label="{{ site.Title }} — Home">
-      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__icon" aria-hidden="true">
+        {{ partial "icon.html" (dict "name" "cpu" "size" 18) }}
+      </span>
       <span class="brand__name">{{ site.Title }}</span>
     </a>
 
